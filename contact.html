@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | NeoGaming</title>
+    <!-- Link to our external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">NeoGaming</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container animate-fade">
+        <section class="contact-container">
+            <div class="contact-info">
+                <h1>Get in <span class="highlight">Touch</span></h1>
+                <p>Have questions about our tournaments or community? We're here to help! Reach out to us anytime.</p>
+
+                <div class="info-list">
+                    <div class="info-item">
+                        <span class="icon">📧</span>
+                        <div>
+                            <h3>Email</h3>
+                            <p>support@neogaming.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">📍</span>
+                        <div>
+                            <h3>Location</h3>
+                            <p>123 Digital Way, Gaming City, GC 45678</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">📱</span>
+                        <div>
+                            <h3>Socials</h3>
+                            <p>@NeoGamingOfficial</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-box">
+                <!-- FORM SECTION -->
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject">
+                            <option>General Inquiry</option>
+                            <option>Tournament Entry</option>
+                            <option>Bug Report</option>
+                            <option>Feedback</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" rows="5" placeholder="How can we help you?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-block">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">NeoGaming</div>
+            <p>Connecting gamers across the globe.</p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NeoGaming Project. Built for Web Development Class.</p>
+        </div>
+    </footer>
+
+    <style>
+        .highlight {
+            color: var(--primary-color);
+        }
+
+        .contact-container {
+            display: flex;
+            gap: 50px;
+            padding: 2rem 0;
+        }
+
+        .contact-info {
+            flex: 1;
+        }
+
+        .contact-info h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+        }
+
+        .info-list {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .icon {
+            font-size: 2rem;
+            background: var(--bg-card);
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            border: 1px solid var(--secondary-color);
+        }
+
+        /* FORM STYLING */
+        .contact-form-box {
+            flex: 1;
+            background: var(--bg-card);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: var(--text-main);
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            background: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            color: white;
+            font-family: inherit;
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 10px rgba(0, 242, 254, 0.2);
+        }
+
+        .btn-block {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 900px) {
+            .contact-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+
+</body>
+
+</html>

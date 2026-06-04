@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoGaming | Welcome to the Future</title>
+    <!-- Link to our external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. HEADER SECTION -->
+    <header>
+        <div class="logo">NeoGaming</div>
+        <nav>
+            <ul>
+                <!-- Relative links to our other pages -->
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <!-- This is the big banner at the top of the home page -->
+    <section class="hero animate-fade">
+        <div class="container hero-content">
+            <h1>Level Up Your <span class="highlight">Experience</span></h1>
+            <p>Join the world's most advanced gaming community. Experience next-gen graphics, exclusive tournaments, and a vibrant community of gamers.</p>
+            <div class="hero-btns">
+                <a href="#features" class="btn">Explore Features</a>
+                <a href="contact.html" class="btn btn-outline">Join Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. FEATURES SECTION -->
+    <!-- Simple cards to show what the site offers -->
+    <section id="features" class="container">
+        <h2 class="section-title">Why NeoGaming?</h2>
+        <div class="card-grid">
+            <div class="card">
+                <img src="assets/images/feature-1.png" alt="High Performance Gaming">
+                <h3>Pro Gear</h3>
+                <p>Access reviews and guides for the best gaming hardware on the market.</p>
+            </div>
+            <div class="card">
+                <div class="placeholder-img" style="background: var(--accent-color);">🏆</div>
+                <h3>Tournaments</h3>
+                <p>Compete in weekly leagues and win real prizes with our global leaderboard.</p>
+            </div>
+            <div class="card">
+                <div class="placeholder-img" style="background: var(--secondary-color);">🤝</div>
+                <h3>Community</h3>
+                <p>Find your squad and connect with millions of players worldwide.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. FOOTER SECTION -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo">NeoGaming</div>
+            <p>Connecting gamers across the globe.</p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NeoGaming Project. Built for Web Development Class.</p>
+        </div>
+    </footer>
+
+    <!-- STYLES SPECIFIC TO INDEX PAGE -->
+    <style>
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url('assets/images/hero.png');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            text-align: center;
+        }
+
+        .highlight {
+            color: var(--primary-color);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            color: var(--text-muted);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary-color);
+            margin-left: 10px;
+        }
+
+        .btn-outline:hover {
+            background: var(--primary-color);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            text-transform: uppercase;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--bg-card);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-color);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+        }
+
+        .placeholder-img {
+            width: 100%;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+        }
+    </style>
+
+</body>
+</html>

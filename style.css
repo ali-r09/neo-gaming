@@ -1,0 +1,156 @@
+/* 
+  NEOGAMING - MAIN STYLESHEET
+  Theme: Futuristic Gaming Community
+  Author: Antigravity Project
+*/
+
+/* 1. CSS VARIABLES (Custom Properties)
+   Think of these as "labels" for your colors and fonts. 
+   If you change a color here, it updates everywhere on the site!
+*/
+:root {
+  --primary-color: #00f2fe;    /* Bright Teal */
+  --secondary-color: #4facfe;  /* Electric Blue */
+  --accent-color: #f093fb;     /* Neon Purple */
+  --bg-dark: #0f172a;          /* Deep Dark Blue for background */
+  --bg-card: #1e293b;          /* Slightly lighter dark for cards */
+  --text-main: #f1f5f9;        /* Off-white for readability */
+  --text-muted: #94a3b8;       /* Grayish for less important text */
+  --gradient-main: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+  --font-main: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --transition: all 0.3s ease; /* Smooth effect for hovers */
+}
+
+/* 2. MODERN RESET
+   This clears the default browser styles so our site looks consistent.
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  line-height: 1.6;
+  overflow-x: hidden; /* Prevents horizontal scroll bugs */
+}
+
+/* 3. NAVIGATION MENU */
+header {
+  background: rgba(15, 23, 42, 0.95); /* Semi-transparent dark background */
+  backdrop-filter: blur(10px);        /* Trendy glassmorphism effect */
+  padding: 1rem 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 2px solid var(--secondary-color);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  background: var(--gradient-main);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 500;
+  transition: var(--transition);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+nav ul li a:hover {
+  color: var(--primary-color);
+  background: rgba(0, 242, 254, 0.1);
+}
+
+/* 4. REUSABLE UTILITIES */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 5%;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background: var(--gradient-main);
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 242, 254, 0.3);
+}
+
+/* 5. FOOTER */
+footer {
+  background-color: #020617;
+  padding: 3rem 5%;
+  text-align: center;
+  border-top: 1px solid var(--bg-card);
+  margin-top: 50px;
+}
+
+.footer-content {
+  margin-bottom: 1.5rem;
+}
+
+footer p {
+  color: var(--text-muted);
+}
+
+/* Simple Animation: Fade In */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade {
+  animation: fadeIn 1s ease-out forwards;
+}
+
+/* 6. RESPONSIVE DESIGN (FOR PHONES) */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  nav ul {
+    margin-top: 15px;
+  }
+  
+  nav ul li {
+    margin: 0 10px;
+  }
+}

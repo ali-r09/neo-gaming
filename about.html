@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | NeoGaming</title>
+    <!-- Link to our external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">NeoGaming</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container animate-fade">
+        <section class="about-hero">
+            <h1>Our Mission</h1>
+            <p>At NeoGaming, we believe that gaming is more than just a hobby—it's a way to connect, learn, and grow
+                together. Our mission is to build the ultimate digital playground for everyone.</p>
+        </section>
+
+        <section class="story-section">
+            <div class="story-content">
+                <h2>The NeoGaming Story</h2>
+                <p>Founded in 2024 by a group of passionate students, NeoGaming started as a small forum for sharing
+                    game tips. Today, it has grown into a global community of over 50,000 active members.</p>
+                <p>We provide a space where beginners can learn from pros, and where every gamer can find their home.
+                    Whether you're into FPS, RPGs, or Indie games, there's a place for you here.</p>
+            </div>
+            <div class="story-image">
+                <!-- Using a colored box as a placeholder for an image -->
+                <div class="image-box">GA</div>
+            </div>
+        </section>
+
+        <section class="team-section">
+            <h2 class="section-title">Meet the Team</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="avatar">Alex</div>
+                    <h3>Alex Rivera</h3>
+                    <p>Founder & Lead Dev</p>
+                </div>
+                <div class="team-member">
+                    <div class="avatar">Sarah</div>
+                    <h3>Sarah Chen</h3>
+                    <p>Community Manager</p>
+                </div>
+                <div class="team-member">
+                    <div class="avatar">Jason</div>
+                    <h3>Jason Lee</h3>
+                    <p>Lead Designer</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">NeoGaming</div>
+            <p>Connecting gamers across the globe.</p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NeoGaming Project. Built for Web Development Class.</p>
+        </div>
+    </footer>
+
+    <style>
+        .about-hero {
+            text-align: center;
+            padding: 4rem 0;
+            background: rgba(30, 41, 59, 0.5);
+            border-radius: 20px;
+            margin-bottom: 4rem;
+        }
+
+        .about-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        .about-hero p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.2rem;
+        }
+
+        .story-section {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 5rem;
+        }
+
+        .story-content {
+            flex: 1;
+        }
+
+        .story-content h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--secondary-color);
+        }
+
+        .story-content p {
+            margin-bottom: 1rem;
+        }
+
+        .story-image {
+            flex: 1;
+        }
+
+        .image-box {
+            width: 100%;
+            height: 300px;
+            background: var(--gradient-main);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+            font-weight: bold;
+            color: white;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .team-member {
+            background: var(--bg-card);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .team-member:hover {
+            transform: scale(1.05);
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            background: #334155;
+            border-radius: 50%;
+            margin: 0 auto 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            border: 3px solid var(--accent-color);
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 768px) {
+            .story-section {
+                flex-direction: column;
+            }
+        }
+    </style>
+
+</body>
+
+</html>

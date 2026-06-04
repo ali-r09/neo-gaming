@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | NeoGaming</title>
+    <!-- Link to our external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">NeoGaming</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container animate-fade">
+        <section class="gallery-header">
+            <h1>Gaming Gallery</h1>
+            <p>A glimpse into the stunning world of high-performance gaming and our community events.</p>
+        </section>
+
+        <!-- 5. GRID LAYOUT WITH HOVER EFFECTS -->
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="assets/images/gallery-1.png" alt="RGB Keyboard">
+                <div class="overlay">
+                    <span>Performance Gear</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery-2.png" alt="eSports Arena">
+                <div class="overlay">
+                    <span>Global Events</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery-3.png" alt="PC Build">
+                <div class="overlay">
+                    <span>Dream Setups</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/hero.png" alt="Gaming Station">
+                <div class="overlay">
+                    <span>Command Center</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/feature-1.png" alt="Controller">
+                <div class="overlay">
+                    <span>Next-Gen Input</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <!-- Using a colorful placeholder -->
+                <div class="image-placeholder" style="background: var(--accent-color);">
+                    🎮
+                    <div class="overlay">
+                        <span>Streaming Life</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">NeoGaming</div>
+            <p>Connecting gamers across the globe.</p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NeoGaming Project. Built for Web Development Class.</p>
+        </div>
+    </footer>
+
+    <style>
+        .gallery-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .gallery-header h1 {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        /* 
+           The Gallery Grid:
+           repeat(auto-fit, minmax(300px, 1fr)) means:
+           "Make as many columns as possible that are at least 300px wide"
+        */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            aspect-ratio: 16/9;
+            /* Keeps all items the same size */
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover {
+            border-color: var(--primary-color);
+            transform: scale(1.02);
+        }
+
+        .gallery-item img,
+        .image-placeholder {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .image-placeholder {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+        }
+
+        /* 
+           Image zoom effect on hover
+        */
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        /* 
+           Overlay effect: 
+           This is hidden (opacity: 0) by default and appears on hover.
+        */
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover .overlay {
+            opacity: 1;
+        }
+
+        .overlay span {
+            color: white;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 5px;
+        }
+    </style>
+
+</body>
+
+</html>
